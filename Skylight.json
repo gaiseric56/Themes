@@ -1,0 +1,155 @@
+{
+  "name": "Sky Light",
+  "description": "Soft light sky-blue theme with blurred clouds. Text colors untouched.",
+  "version": "1.0",
+  "authors": [
+    {
+      "name": "Your Name",
+      "id": "0"
+    }
+  ],
+  "semanticColors": {
+    "BACKGROUND_BASE_LOW": [
+      "#E8F2FC",
+      "#E8F2FC"
+    ],
+    "BACKGROUND_BASE_LOWER": [
+      "#D2E4F7",
+      "#D2E4F7"
+    ],
+    "BACKGROUND_BASE_LOWEST": [
+      "#D2E4F7",
+      "#D2E4F7"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#DDEBFA",
+      "#DDEBFA"
+    ],
+    "BACKGROUND_SURFACE_HIGH": [
+      "#F8FBFF",
+      "#F8FBFF"
+    ],
+    "BACKGROUND_SURFACE_HIGHEST": [
+      "#F8FBFF",
+      "#F8FBFF"
+    ],
+    "BG_SURFACE_RAISED": [
+      "#F8FBFF",
+      "#F8FBFF"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#CFE3F8",
+      "#CFE3F8"
+    ],
+    "BACKGROUND_MOD_SUBTLE": [
+      "#7FB5E814",
+      "#7FB5E814"
+    ],
+    "BACKGROUND_MOD_MUTED": [
+      "#7FB5E81A",
+      "#7FB5E81A"
+    ],
+    "BACKGROUND_MOD_NORMAL": [
+      "#7FB5E826",
+      "#7FB5E826"
+    ],
+    "BACKGROUND_MOD_STRONG": [
+      "#7FB5E833",
+      "#7FB5E833"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#E3EFFB",
+      "#E3EFFB"
+    ],
+    "MOBILE_CHATINPUT_BACKGROUND_DEFAULT": [
+      "#E3EFFB",
+      "#E3EFFB"
+    ],
+    "MOBILE_CHATINPUT_BACKGROUND_ACTIVE": [
+      "#E3EFFB",
+      "#E3EFFB"
+    ],
+    "REDESIGN_CHAT_INPUT_BACKGROUND": [
+      "#E3EFFB",
+      "#E3EFFB"
+    ],
+    "INPUT_BACKGROUND_DEFAULT": [
+      "#E3EFFB",
+      "#E3EFFB"
+    ],
+    "CARD_BACKGROUND_DEFAULT": [
+      "#E8F2FC",
+      "#E8F2FC"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#E8F2FC",
+      "#E8F2FC"
+    ],
+    "CARD_SECONDARY_BACKGROUND_DEFAULT": [
+      "#E8F2FC",
+      "#E8F2FC"
+    ],
+    "EMBED_BACKGROUND": [
+      "#E8F2FC",
+      "#E8F2FC"
+    ],
+    "EMBED_BACKGROUND_ALTERNATE": [
+      "#DDEBFA",
+      "#DDEBFA"
+    ],
+    "MOBILE_EMBED_BACKGROUND_DEFAULT": [
+      "#E8F2FC",
+      "#E8F2FC"
+    ],
+    "MODAL_BACKGROUND": [
+      "#F8FBFF",
+      "#F8FBFF"
+    ],
+    "MODAL_FOOTER_BACKGROUND": [
+      "#E8F2FC",
+      "#E8F2FC"
+    ],
+    "MOBILE_ACTIONSHEET_BACKGROUND": [
+      "#F8FBFF",
+      "#F8FBFF"
+    ],
+    "PANEL_BG": [
+      "#E8F2FC",
+      "#E8F2FC"
+    ],
+    "TAB_BAR_BACKGROUND": [
+      "#E8F2FC",
+      "#E8F2FC"
+    ],
+    "MESSAGE_BACKGROUND_HOVER": [
+      "#7FB5E814",
+      "#7FB5E814"
+    ],
+    "BORDER_SUBTLE": [
+      "#7FB5E833",
+      "#7FB5E833"
+    ],
+    "BORDER_NORMAL": [
+      "#7FB5E84D",
+      "#7FB5E84D"
+    ],
+    "BLUR_FALLBACK": [
+      "#F8FBFFF5",
+      "#F8FBFFF5"
+    ],
+    "BLUR_FALLBACK_PRESSED": [
+      "#F8FBFFF5",
+      "#F8FBFFF5"
+    ],
+    "ANDROID_NAVIGATION_BAR_BACKGROUND": [
+      "#E8F2FC",
+      "#E8F2FC"
+    ]
+  },
+  "spec": 2,
+  "background": {
+    "url": "https://github.com/YOUR_USER/YOUR_REPO/raw/refs/heads/main/Background.png",
+    "alpha": 0.6,
+    "blur": 0.75
+  }
+}
