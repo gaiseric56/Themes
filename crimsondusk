@@ -1,0 +1,219 @@
+{
+  "name": "Crimson Dusk",
+  "description": "Dark crimson-moon style theme with a little extra color. Text colors untouched.",
+  "version": "1.0",
+  "authors": [
+    {
+      "name": "Crimson Dusk",
+      "id": "0"
+    }
+  ],
+  "semanticColors": {
+    "BACKGROUND_BASE_LOW": [
+      "#12070B",
+      "#12070B"
+    ],
+    "BACKGROUND_BASE_LOWER": [
+      "#0B0508",
+      "#0B0508"
+    ],
+    "BACKGROUND_BASE_LOWEST": [
+      "#080305",
+      "#080305"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#0B0508",
+      "#0B0508"
+    ],
+    "BACKGROUND_SURFACE_HIGH": [
+      "#20101A",
+      "#20101A"
+    ],
+    "BACKGROUND_SURFACE_HIGHEST": [
+      "#26121C",
+      "#26121C"
+    ],
+    "BG_SURFACE_RAISED": [
+      "#26121C",
+      "#26121C"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#4A111F",
+      "#4A111F"
+    ],
+    "BACKGROUND_BRAND": [
+      "#C41E3A",
+      "#C41E3A"
+    ],
+    "BADGE_BACKGROUND_BRAND": [
+      "#C41E3A",
+      "#C41E3A"
+    ],
+    "BACKGROUND_CODE": [
+      "#C41E3A14",
+      "#C41E3A14"
+    ],
+    "BACKGROUND_MOD_SUBTLE": [
+      "#C41E3A14",
+      "#C41E3A14"
+    ],
+    "BACKGROUND_MOD_MUTED": [
+      "#C41E3A1A",
+      "#C41E3A1A"
+    ],
+    "BACKGROUND_MOD_NORMAL": [
+      "#C41E3A29",
+      "#C41E3A29"
+    ],
+    "BACKGROUND_MOD_STRONG": [
+      "#C41E3A38",
+      "#C41E3A38"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#180A10",
+      "#180A10"
+    ],
+    "MOBILE_CHATINPUT_BACKGROUND_DEFAULT": [
+      "#180A10",
+      "#180A10"
+    ],
+    "MOBILE_CHATINPUT_BACKGROUND_ACTIVE": [
+      "#20101A",
+      "#20101A"
+    ],
+    "REDESIGN_CHAT_INPUT_BACKGROUND": [
+      "#180A10",
+      "#180A10"
+    ],
+    "INPUT_BACKGROUND_DEFAULT": [
+      "#180A10",
+      "#180A10"
+    ],
+    "INPUT_BORDER_ACTIVE": [
+      "#E0354F",
+      "#E0354F"
+    ],
+    "MOBILE_CHATINPUT_BORDER_ACTIVE": [
+      "#E0354F",
+      "#E0354F"
+    ],
+    "CARD_BACKGROUND_DEFAULT": [
+      "#180A10",
+      "#180A10"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#180A10",
+      "#180A10"
+    ],
+    "CARD_SECONDARY_BACKGROUND_DEFAULT": [
+      "#180A10",
+      "#180A10"
+    ],
+    "EMBED_BACKGROUND": [
+      "#180A10",
+      "#180A10"
+    ],
+    "EMBED_BACKGROUND_ALTERNATE": [
+      "#20101A",
+      "#20101A"
+    ],
+    "MOBILE_EMBED_BACKGROUND_DEFAULT": [
+      "#180A10",
+      "#180A10"
+    ],
+    "MODAL_BACKGROUND": [
+      "#20101A",
+      "#20101A"
+    ],
+    "MODAL_FOOTER_BACKGROUND": [
+      "#180A10",
+      "#180A10"
+    ],
+    "MOBILE_ACTIONSHEET_BACKGROUND": [
+      "#20101A",
+      "#20101A"
+    ],
+    "PANEL_BG": [
+      "#12070B",
+      "#12070B"
+    ],
+    "TAB_BAR_BACKGROUND": [
+      "#12070B",
+      "#12070B"
+    ],
+    "MESSAGE_BACKGROUND_HOVER": [
+      "#C41E3A12",
+      "#C41E3A12"
+    ],
+    "BORDER_SUBTLE": [
+      "#C41E3A26",
+      "#C41E3A26"
+    ],
+    "BORDER_NORMAL": [
+      "#C41E3A40",
+      "#C41E3A40"
+    ],
+    "BORDER_STRONG": [
+      "#C41E3A66",
+      "#C41E3A66"
+    ],
+    "BLUR_FALLBACK": [
+      "#180A10F5",
+      "#180A10F5"
+    ],
+    "BLUR_FALLBACK_PRESSED": [
+      "#180A10F5",
+      "#180A10F5"
+    ],
+    "ANDROID_NAVIGATION_BAR_BACKGROUND": [
+      "#0B0508",
+      "#0B0508"
+    ],
+    "CONTROL_PRIMARY_BACKGROUND_DEFAULT": [
+      "#C41E3A",
+      "#C41E3A"
+    ],
+    "CONTROL_PRIMARY_BACKGROUND_ACTIVE": [
+      "#A3162F",
+      "#A3162F"
+    ],
+    "INTERACTIVE_ACCENT_BACKGROUND_DEFAULT": [
+      "#C41E3A",
+      "#C41E3A"
+    ],
+    "INTERACTIVE_ACCENT_BACKGROUND_ACTIVE": [
+      "#A3162F",
+      "#A3162F"
+    ],
+    "SWITCH_BACKGROUND_SELECTED_DEFAULT": [
+      "#C41E3A",
+      "#C41E3A"
+    ],
+    "CHAT_INPUT_SEND_BUTTON_ACTIVE_BACKGROUND": [
+      "#C41E3A",
+      "#C41E3A"
+    ],
+    "MENTION_BACKGROUND": [
+      "#C41E3A33",
+      "#C41E3A33"
+    ],
+    "CHECKBOX_BACKGROUND_SELECTED_DEFAULT": [
+      "#C41E3A",
+      "#C41E3A"
+    ],
+    "ICON_BRAND": [
+      "#E0354F",
+      "#E0354F"
+    ],
+    "CONTROL_BRAND_FOREGROUND": [
+      "#E0354F",
+      "#E0354F"
+    ]
+  },
+  "spec": 2,
+  "background": {
+    "url": "https://github.com/gaiseric56/themes/raw/refs/heads/main/Crimson-Background.png",
+    "alpha": 0.55,
+    "blur": 0.6
+  }
+}
