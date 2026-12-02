@@ -4,7 +4,7 @@
   "version": "1.0",
   "authors": [
     {
-      "name": "Your Name",
+      "name": "gaiseric56",
       "id": "0"
     }
   ],
@@ -148,7 +148,7 @@
   },
   "spec": 2,
   "background": {
-    "url": "https://github.com/YOUR_USER/YOUR_REPO/raw/refs/heads/main/Background.png",
+    "url": "https://github.com/gaiseric56/skylight/raw/refs/heads/main/Background.png",
     "alpha": 0.6,
     "blur": 0.75
   }
